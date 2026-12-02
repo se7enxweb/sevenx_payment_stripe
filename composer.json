@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/sevenx_payment_stripe",
     "description": "Stripe Payment Element gateway for eZ Publish 4 / Exponential CMS. Integrates the Stripe PaymentIntents API and Stripe.js Payment Element into the eZ Publish shop workflow. Supports cards, Apple Pay, Google Pay, Link, Stripe Tax, and all Stripe-enabled payment methods.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "eZ Publish",
         "eZ Publish Legacy",
@@ -28,10 +28,12 @@
     ],
     "require": {
         "php": ">=8.0.0",
-        "stripe/stripe-php": "^14.0"
+        "stripe/stripe-php": "^14.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "minimum-stability": "stable",
     "extra": {
+        "exponential-extension-name": "sevenx_payment_stripe",
         "ezpublish-legacy-extension-name": "sevenx_payment_stripe"
     }
 }
