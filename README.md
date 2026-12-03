@@ -166,3 +166,4 @@ DisplayHelp=false
 
 Copyright (C) 2001–2026 [7x](https://se7enx.com). Released under the **GNU General Public License v2.0 (or any later version)** — see [LICENSE](LICENSE).
 
+**Official status:** Officially Supported for Exponential 6.
