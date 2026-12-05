@@ -1,0 +1,18 @@
+Changes for 1.0.3 — 2026-12-05
+
+New features
+- Stripe Checkout, the payment page hosted by Stripe (stripe.ini CheckoutMode=hosted; default element, the
+  Payment Element as before). The gateway creates a Checkout Session for the order's own total and redirects the
+  buyer to it: the operation's redirect_url, which the Exponential API's commerce.checkout.confirm answers as
+  redirectUrl, so headless front ends can take payments. The order completes on the next checkout run (the kept
+  session is retrieved from Stripe) or on the new webhook charge/webhook (checkout.session.completed, signature
+  checked with the secret stripe-webhook-secret), after the same checks as the Payment Element's. HostedSuccessUrl
+  and HostedCancelUrl name the pages Stripe returns to. doc/HOSTED.md, doc/HOSTED.ger-DE.md.
+- Unit tests without a Stripe account (phpunit.xml.dist, tests/unit/HostedCheckoutTest.php): a recorded paid
+  session, the webhook signature, stripe-mock.
+
+Pending
+- The live test with Stripe test keys (doc/HOSTED.md, "Pending").
+
+Other
+- extension.xml: <release> agrees with <version>.

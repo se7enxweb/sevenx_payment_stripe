@@ -19,3 +19,11 @@ DisplayHelp=false
 # Currency every PaymentIntent is created in and checked against (lower case
 # ISO 4217). An intent paid in another currency never completes an order.
 Currency=usd
+# element: the Payment Element on the site's checkout page (as before). hosted: Stripe Checkout, the payment page
+# hosted by Stripe; the checkout redirects the buyer there (the Exponential API answers redirectUrl), and the order
+# completes on the next checkout run or on the webhook charge/webhook (secret stripe-webhook-secret). See doc/HOSTED.md.
+CheckoutMode=element
+# Where Stripe sends the buyer back (hosted). {CHECKOUT_SESSION_ID} and {ORDER_ID} are filled in. Empty: this site's
+# /shop/checkout and /shop/basket. A headless front end names its own pages here.
+HostedSuccessUrl=
+HostedCancelUrl=

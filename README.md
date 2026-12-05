@@ -87,6 +87,7 @@ See **[doc/INSTALL.md](doc/INSTALL.md)** for complete requirements and installat
 | [doc/INSTALL.md](doc/INSTALL.md) | Requirements, installation, Composer setup, INI configuration |
 | [doc/FEATURES.md](doc/FEATURES.md) | Full feature list — security, Stripe Tax, Payment Element |
 | [doc/FAQ.md](doc/FAQ.md) | Troubleshooting and common questions |
+| [doc/HOSTED.md](doc/HOSTED.md) | Stripe Checkout (hosted payment page) for headless front ends, the webhook, tests ([German](doc/HOSTED.ger-DE.md)) |
 | [doc/TODO.md](doc/TODO.md) | Roadmap and planned improvements |
 | [doc/EZCURLGATEWAY.md](doc/EZCURLGATEWAY.md) | eZCurlGateway PHP 8 fork — diff vs stock, rationale |
 | [doc/changelogs/](doc/changelogs/) | Version history |

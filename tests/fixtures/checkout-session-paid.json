@@ -1,0 +1,19 @@
+{
+  "id": "cs_test_fixture",
+  "object": "checkout.session",
+  "status": "complete",
+  "payment_status": "paid",
+  "client_reference_id": "4711",
+  "amount_total": 2599,
+  "currency": "usd",
+  "metadata": { "order_id": "4711" },
+  "payment_intent": {
+    "id": "pi_test_fixture",
+    "object": "payment_intent",
+    "status": "succeeded",
+    "amount": 2599,
+    "amount_received": 2599,
+    "currency": "usd",
+    "metadata": { "order_id": "4711" }
+  }
+}

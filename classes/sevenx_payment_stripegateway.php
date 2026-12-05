@@ -67,6 +67,19 @@ class Sevenx_Payment_StripeGateway extends eZCurlGateway
             return eZWorkflowEventType::STATUS_ACCEPTED;
         }
 
+        // Case 3: Stripe Checkout (stripe.ini CheckoutMode=hosted): the buyer pays on Stripe's page. A paid session
+        // completes the order now; otherwise the buyer is sent to the open or a new session (the operation's
+        // redirect_url, which the Exponential API answers as redirectUrl). See classes/sevenx_payment_stripehosted.php.
+        require_once __DIR__ . '/sevenx_payment_stripehosted.php';
+        if ( $order && Sevenx_Payment_StripeHosted::enabled() )
+        {
+            $step = Sevenx_Payment_StripeHosted::step( $order );
+            if ( $step === 'paid' )
+                return eZWorkflowEventType::STATUS_ACCEPTED;
+            $process->RedirectUrl = $step[1];
+            return eZWorkflowType::STATUS_REDIRECT_REPEAT;
+        }
+
         // Case 2: Fresh checkout — render the Stripe Payment Element form.
         // ezjsc-stripe::verify (called by JS after Stripe redirect) already set
         // status_id to 1000 before the clean reload reaches here, so Case 1

@@ -2,7 +2,7 @@
 <extension version="1">
   <metadata>
     <name>sevenx_payment_stripe</name>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <status>supported</status>
     <summary>7x Payment Gateway : Stripe</summary>
     <description>Stripe Payment Element gateway for eZ Publish 4 / Exponential CMS. Integrates the Stripe PaymentIntents API and Stripe.js Payment Element into the eZ Publish shop workflow. Supports cards, Apple Pay, Google Pay, Link, Stripe Tax, and all Stripe-enabled payment methods.</description>
@@ -10,7 +10,7 @@
     <version>
         <major>1</major>
         <minor>0</minor>
-        <release>1</release>
+        <release>3</release>
     </version>
 
     <copyright>Copyright (C) 2001 - 2026 7x. All rights reserved.</copyright>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The sevenx_payment_stripe unit tests: no database, no kernel, no Stripe account. The Stripe SDK is loaded from
+  STRIPE_PHP_AUTOLOAD, else ../../vendor/autoload.php (the installation), else vendor/autoload.php; the tests that need
+  it skip without it. STRIPE_MOCK_URL (http://127.0.0.1:12111) runs the stripe-mock tests.
+  Run from this directory: phpunit
+-->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         bootstrap="tests/bootstrap.php"
+         colors="false"
+         cacheDirectory="var/phpunit"
+         failOnWarning="true"
+         beStrictAboutOutputDuringTests="true">
+    <testsuites>
+        <testsuite name="unit">
+            <directory suffix="Test.php">tests/unit</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
